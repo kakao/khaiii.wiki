@@ -3,6 +3,11 @@ Pull Request 방법
 
 코드 수정을 마치고 develop 브랜치에 머지를 위한 pull request를 하기 전에 해야할 체크리스트입니다.
 
+develop 브랜치에 머지를 요청하는 방법은 fork한 저장소에서 "Pull Request" 버튼을 누르고 나면 아래와 같이 맨 위에서 선택할 수 있습니다.
+
+![](https://raw.githubusercontent.com/kakao/khaiii/develop/doc/img/pull-request-to-develop.png)
+
+
 ### 테스트
 빌드 방법에 따라 정상적으로 빌드 했다면, `build` 디렉토리 아래에서 다음과 같이 테스트를 실행할 수 있습니다.
 
