@@ -1,6 +1,3 @@
-Pull Request 방법
-----
-
 코드 수정을 마치고 develop 브랜치에 머지를 위한 pull request를 하기 전에 해야할 체크리스트입니다.
 
 develop 브랜치에 머지를 요청하는 방법은 fork한 저장소에서 "Pull Request" 버튼을 누르고 나면 아래와 같이 맨 위에서 선택할 수 있습니다.
@@ -8,7 +5,8 @@ develop 브랜치에 머지를 요청하는 방법은 fork한 저장소에서 "P
 ![](https://raw.githubusercontent.com/kakao/khaiii/develop/doc/img/pull-request-to-develop.png)
 
 
-### 테스트
+테스트
+----
 빌드 방법에 따라 정상적으로 빌드 했다면, `build` 디렉토리 아래에서 다음과 같이 테스트를 실행할 수 있습니다.
 
 ```
@@ -61,7 +59,8 @@ $ test/khaiii
 만약 테스트가 깨진다면 pull request 전에 수정을 완료해 주시길 부탁드립니다.
 
 
-### PyLint
+PyLint
+----
 khaiii에 포함된 python 코드는 [PEP8](https://www.python.org/dev/peps/pep-0008/)을 따르고 있습니다. 그리고 이러한 코드 스타일을 체크하는 툴로 [pylint](https://www.pylint.org/)를 사용합니다. pylint를 실행하면 아래와 같은 메세지를 볼 수 있는데요,
 
 ```bash
@@ -92,7 +91,8 @@ pip install git-pylint-commit-hook
 그리고 마지막으로, `.git/hooks/pre-commit` 파일에 `git-pylint-commit-hook`을 등록해 두면 커밋 명령 시 git-pylint-commit-hook을 자동으로 실행하고, 만약 pylint 에러가 존재할 경우 커밋이 중지됩니다. (권고 사항)
 
 
-### CppLint
+CppLint
+----
 khaiii에 포함된 C++ 코드는 [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)를 따르고 있습니다. 마찬가지로 [cpplint](https://github.com/cpplint/cpplint)라는 툴을 통해 스타일을 체크합니다. 아래와 같은 명령으로 cpplint를 실행하여 수정을 부탁드립니다.
 
 ```bash
