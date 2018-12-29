@@ -1,10 +1,11 @@
 코드 수정을 마치고 develop 브랜치에 머지를 위한 pull request를 하기 전에 해야할 체크리스트입니다.
 
+
 develop 브랜치
 ----
 develop 브랜치에 머지를 요청하는 방법은 fork한 저장소에서 "Pull Request" 버튼을 누르고 나면 아래와 같이 맨 위에서 선택할 수 있습니다.
 
-![](https://raw.githubusercontent.com/kakao/khaiii/develop/doc/img/pull-request-to-develop.png)
+[[https://github.com/kakao/khaiii/blob/master/doc/img/pull-request-to-develop.png]]
 
 
 테스트
