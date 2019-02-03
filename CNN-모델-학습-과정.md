@@ -203,46 +203,41 @@ B-JKB:I-JX:0
 INFO:root:vocab.in: 5109 entries, 512 cutoff
 INFO:root:vocab.out: 500 entries, 0 cutoff
 INFO:root:restore.dic: 4303 entries
-corpus.dev: 100%|██████████████████████████████████████████| 64444/64444 [00:01<00:00, 48233.74it/s]
-INFO:root:corpus.dev: 5000 sentences
-corpus.train: 100%|██████████████████████████████████| 10763939/10763939 [04:25<00:00, 40485.96it/s]
-INFO:root:corpus.train: 844614 sentences
-INFO:root:config: {'batch_grow': 10000,
- 'batch_size': 500,
- 'best_step': 0,
- 'check_step': 10000,
+munjong.dev: 100%|█████████████████████████████████████████| 64444/64444 [00:01<00:00, 43958.83it/s]
+INFO:root:munjong.dev: 5000 sentences
+munjong.test: 100%|████████████████████████████████████████| 64589/64589 [00:01<00:00, 39999.19it/s]
+INFO:root:munjong.test: 5000 sentences
+munjong.train: 100%|█████████████████████████████████| 10763939/10763939 [04:51<00:00, 36971.95it/s]
+INFO:root:munjong.train: 844614 sentences
+INFO:root:config: {'batch_size': 500,
+ 'best_epoch': 0,
  'context_len': 7,
  'cutoff': 2,
  'debug': False,
  'embed_dim': 30,
  'epoch': 0,
- 'gpu_num': 0,
+ 'gpu_num': 5,
  'hidden_dim': 310,
  'in_pfx': 'corpus',
  'learning_rate': 0.001,
- 'logdir': './logdir',
+ 'logdir': './logdir5',
  'lr_decay': 0.9,
- 'model_id': 'corpus.cut2.win3.sdo0.0.emb30.lr0.001.lrd0.9.bs500.cs10000.bg10000',
- 'out_dir': './logdir/corpus.cut2.win3.sdo0.0.emb30.lr0.001.lrd0.9.bs500.cs10000.bg10000',
+ 'model_id': 'corpus.cut2.win3.sdo0.0.emb30.lr0.001.lrd0.9.bs500',
+ 'out_dir': './logdir/corpus.cut2.win3.sdo0.0.emb30.lr0.001.lrd0.9.bs500',
  'patience': 10,
  'rsc_src': '../rsc/src',
  'spc_dropout': 0.0,
- 'step': 0,
  'window': 3}
-INFO:root:{{{{ training begin: 01/28 23:58:07 {{{{
-    [  0|    0]  [Los trn]  [Los dev]  [Acc chr]  [Acc wrd]  [F-score]           [LR]        [BS]
-                    0.5310     0.3232     0.9009     0.8075     0.8730 BEST      0.00100000  500
-    [  0|    1]  [Los trn]  [Los dev]  [Acc chr]  [Acc wrd]  [F-score]           [LR]        [BS]
-                    0.2876     0.2653     0.9183     0.8395     0.8952 BEST      0.00100000  501
-    [  0|    2]  [Los trn]  [Los dev]  [Acc chr]  [Acc wrd]  [F-score]           [LR]        [BS]
-                    0.2451     0.2383     0.9264     0.8522     0.9037 BEST      0.00100000  502
-    [  0|    3]  [Los trn]  [Los dev]  [Acc chr]  [Acc wrd]  [F-score]           [LR]        [BS]
-                    0.2255     0.2221     0.9301     0.8590     0.9081 BEST      0.00100000  503
-    [  0|    4]  [Los trn]  [Los dev]  [Acc chr]  [Acc wrd]  [F-score]           [LR]        [BS]
-                    0.2115     0.2129     0.9335     0.8696     0.9156 BEST      0.00100000  504
-    [  0|    5]  [Los trn]  [Los dev]  [Acc chr]  [Acc wrd]  [F-score]           [LR]        [BS]
-                    0.2025     0.1979     0.9376     0.8743     0.9181 BEST      0.00100000  505
-EPOCH[0]: 100%|████████████████████████████████████████████| 844614/844614 [51:49<00:00, 271.65it/s]
+INFO:root:{{{{ training begin: 02/01 13:49:10 {{{{
+EPOCH[0]: 100%|████████████████████████████████████████████| 844614/844614 [51:17<00:00, 274.42it/s]
+INFO:root:[Los trn]  [Los dev]  [Acc chr]  [Acc wrd]  [F-score]           [LR]
+INFO:root:   0.2512     0.1866     0.9448     0.8876     0.9269 BEST      0.00100000
+EPOCH[1]: 100%|████████████████████████████████████████████| 844614/844614 [49:59<00:00, 281.55it/s]
+INFO:root:[Los trn]  [Los dev]  [Acc chr]  [Acc wrd]  [F-score]           [LR]
+INFO:root:   0.1654     0.1675     0.9496     0.8968     0.9333 BEST      0.00100000
+EPOCH[2]: 100%|████████████████████████████████████████████| 844614/844614 [50:39<00:00, 277.84it/s]
+INFO:root:[Los trn]  [Los dev]  [Acc chr]  [Acc wrd]  [F-score]           [LR]
+INFO:root:   0.1530     0.1638     0.9515     0.8989     0.9348 BEST      0.00100000
 
 ...
 
@@ -252,7 +247,7 @@ EPOCH[0]: 100%|█████████████████████�
 
 학습은 더이상 dev 코퍼스의 성능이 높아지지 않을 때까지 진행하고 자동으로 종료됩니다. 전체 코퍼스를 사용할 경우 NVIDIA P40 GPU 1개를 기준으로 약 3일 정도의 시간이 필요합니다.
 
-학습 결과는 `./logdir/corpus.cut2.win3.sdo0.0.emb30.lr0.001.lrd0.9.bs500.cs10000.bg10000`와 같은 디렉토리 아래에 다음과 같은 파일들이 생성됩니다.
+학습 결과는 `./logdir/corpus.cut2.win3.sdo0.0.emb30.lr0.001.lrd0.9.bs500`와 같은 디렉토리 아래에 다음과 같은 파일들이 생성됩니다.
 * config.json
 * events.out.tfevents.0000000000.hostname
 * log.tsv
@@ -264,7 +259,7 @@ EPOCH[0]: 100%|█████████████████████�
 학습이 완료된 모델을 이용해 간단히 형태소 분석을 수행하는 스크립트는 아래와 같이 실행할 수 있습니다.
 
 ```bash
-$ ./tag.py -m ./logdir/corpus.cut2.win3.sdo0.0.emb30.lr0.001.lrd0.9.bs500.cs10000.bg10000
+$ ./tag.py -m ./logdir/corpus.cut2.win3.sdo0.0.emb30.lr0.001.lrd0.9.bs500
 INFO:root:vocab.in: 5109 entries, 512 cutoff
 INFO:root:vocab.out: 500 entries, 0 cutoff
 INFO:root:restore.dic: 4303 entries
@@ -287,8 +282,6 @@ INFO:root:restore.dic: 4303 entries
 --learning-rate | 초기 learning rate                       | 0.001
 --lr-decay      | learning rate 감소 비율                   | 0.9
 --batch-size    | 배치 크기                                 | 500
---check-step    | 매 N step에 평가를 진행                     | 10000
---batch-grow    | 매 N step에 배치 크기를 1 증가               | 10000
 --patience      | 최고 성능 갱신이 없어도 더 학습을 진행할 epoch 수 | 10
 --gpu-num       | 사용할 GPU 번호                            | 0
 --debug         | 디버그 정보 표시                            |
@@ -302,14 +295,14 @@ pickle 파일 생성
 다음과 같은 명령을 이용해 pickle 파일을 생성합니다.
 
 ```bash
-./pickle_model.py -i ./logdir/corpus.cut2.win3.sdo0.0.emb30.lr0.001.lrd0.9.bs500.cs10000.bg10000
+./pickle_model.py -i ./logdir/corpus.cut2.win3.sdo0.0.emb30.lr0.001.lrd0.9.bs500
 ```
 
-`-i ./logdir/corpus.cut2.win3.sdo0.0.emb30.lr0.001.lrd0.9.bs500.cs10000.bg10000`는 학습 결과 디렉토리를 지정하는 옵션입니다.
+`-i ./logdir/corpus.cut2.win3.sdo0.0.emb30.lr0.001.lrd0.9.bs500`는 학습 결과 디렉토리를 지정하는 옵션입니다.
 
 아래는 이 스크립트를 통해 변환되어 저장되는 base 모델 파일에 대한 목록입니다.
 
-./logdir/corpus.cut2.win3.sdo0.0.emb30.lr0.001.lrd0.9.bs500.cs10000.bg10000 | ../rsc/src
-----------------------------------------------------------------------------|-----------
-config.json                                                                 | base.config.json
-model.state                                                                 | base.model.pickle
+./logdir/corpus.cut2.win3.sdo0.0.emb30.lr0.001.lrd0.9.bs500 | ../rsc/src
+------------------------------------------------------------|-----------
+config.json                                                 | base.config.json
+model.state                                                 | base.model.pickle
