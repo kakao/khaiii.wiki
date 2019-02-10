@@ -241,6 +241,11 @@ INFO:root:   0.1530     0.1638     0.9515     0.8989     0.9348 BEST      0.0010
 
 ...
 
+EPOCH[90]: 100%|███████████████████████████████████████████| 844614/844614 [49:24<00:00, 284.94it/s]
+INFO:root:[Los trn]  [Los dev]  [Acc chr]  [Acc wrd]  [F-score]           [LR]
+INFO:root:   0.1058     0.1237     0.9651     0.9259     0.9524 < 0.9525  0.00000247
+INFO:root:}}}} training end: 02/04 15:25:15, elapsed: 73:36:05, epoch: 90 }}}}
+INFO:root:==== test loss: 0.1241, char acc: 0.9651, word acc: 0.9258, f-score: 0.9526 ====
 ```
 
 학습 진행에 따른 그래프는 기본 로그 경로인 `./logdir` 아래에서 TensorBoard를 이용해 확인하실 수 있습니다.
