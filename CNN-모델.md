@@ -85,7 +85,7 @@
 
 네트워크 구조
 ----
-[[https://github.com/kakao/khaiii/blob/master/doc/img/network.png]]
+[[https://github.com/kakao/khaiii/blob/master/.github/img/network.png]]
 
 위 네트워크는 윈도우가 7이고 음절의 임베딩 크기는 5, 커널의 크기가 3인 4개의 필터를 사용한 convolution입니다. 크기가 \[15, 5\]인 문맥을 하나의 필터를 거치면 길이가 13인 하나의 벡터가 생성되고 전체에 대해 max pooling을 적용하면 하나의 스칼라 값이 됩니다. 4개의 필터를 사용했으므로 최종적으로 길이가 4인 벡터가 나오게 됩니다.
 
