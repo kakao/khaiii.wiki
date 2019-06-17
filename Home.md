@@ -40,5 +40,5 @@ khaiii
 ----
 
 * [[To Do List]]
-* [[띄어쓰기 오류에 강건한 모델을 위한 실험]] [슬라이드](https://github.com/kakao/khaiii/blob/develop/.github/doc/khaiii_for_space_error.pptx)
+* [[띄어쓰기 오류에 강건한 모델을 위한 실험]] ([슬라이드](https://github.com/kakao/khaiii/blob/develop/.github/doc/khaiii_for_space_error.pptx))
 * [LangCon2019](https://songys.github.io/2019LangCon)에서 발표한 [슬라이드](https://songys.github.io/2019LangCon/data/khaiii2.pdf)
