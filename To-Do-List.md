@@ -3,4 +3,5 @@
 - [x] 띄어쓰기 모델과 함께 multi-task learning 실험 [#58](https://github.com/kakao/khaiii/issues/58)
 - [x] PyTorch 버전 1.0 업데이트 (현재 0.4.1로 작성된 코드를 돌리면 정상 동작하지만 성능이 많이 차이납니다. 원인 분석이 필요합니다.) [#72](https://github.com/kakao/khaiii/issues/72)
 - [ ] Conditional Random Fields(CRFs) 실험
+- [ ] Masked Transformer 모델 실험
 - [ ] 세종 구어체 코퍼스 추가 학습
